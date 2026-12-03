@@ -1,0 +1,25 @@
+Why does ice melt?|Ice melts when it absorbs enough heat to change from solid water into liquid water.
+Why does a puddle disappear?|Some of the water evaporates into the air as water vapor. Some may also soak into the ground.
+Why is there water on a cold glass?|Water vapor in the air cools near the glass and condenses into liquid droplets.
+Why do we see lightning before hearing thunder?|Light travels much faster than sound, so the flash reaches us before the thunder.
+Why is the sky blue during the day?|Air molecules scatter shorter wavelengths of sunlight more strongly, making the sky look blue.
+Why do plants need sunlight?|Plants use energy from sunlight to make sugars from carbon dioxide and water during photosynthesis.
+Why do plants have roots?|Roots anchor plants and absorb water and minerals from the soil.
+Why do we have day and night?|Earth rotates. The side facing the Sun has daylight, and the side facing away has night.
+Why does the Moon look bright?|The Moon reflects sunlight toward Earth.
+Why does a ball fall when dropped?|Earth's gravity pulls the ball toward the ground.
+Why does a shadow form?|A shadow forms when an object blocks light from reaching a surface.
+Why do wet clothes dry?|Water in the clothes evaporates and enters the surrounding air as water vapor.
+Why does a mirror show an image?|Its smooth surface reflects light in an orderly way, so light from an object appears to come from behind the mirror.
+How does a bicycle move?|Pedaling usually drives a chain that turns the rear wheel, moving the bicycle forward.
+How do fish breathe underwater?|Water flows over their gills, which absorb dissolved oxygen.
+How does a seed start to grow?|With suitable moisture, oxygen and temperature, the seed germinates and a root begins to emerge.
+How do I use a dictionary?|Look up a word to find its meaning, pronunciation or examples of how it is used.
+How do you find the average of several numbers?|Add the numbers together and divide the total by how many numbers there are.
+How do you calculate the area of a rectangle?|Multiply the rectangle's length by its width using the same units.
+How does a Python for loop work?|It takes items from an iterable one at a time and runs the loop body for each item.
+What is the difference between a list and a dictionary in Python?|A list stores items in order by position. A dictionary stores values under keys.
+What is the difference between ice and steam?|Both are water. Ice is solid water and steam is gaseous water.
+What is the difference between weather and climate?|Weather describes current atmospheric conditions. Climate describes patterns over many years.
+What happens when water freezes?|Liquid water changes into solid ice as it loses heat.
+How can I tell a fruit from a vegetable in botany?|A botanical fruit develops from a flower's ovary. Roots, stems and leaves are other edible plant parts.

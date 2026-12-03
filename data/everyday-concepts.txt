@@ -1,0 +1,108 @@
+an apple|An apple is a fruit that grows on a tree. It has a core with seeds and usually tastes sweet or tart.
+a banana|A banana is a soft, sweet fruit with a peel that usually turns yellow when ripe.
+an orange|An orange is a citrus fruit with a thick peel and juicy segments.
+a mango|A mango is a sweet tropical fruit with one large, flat seed.
+a grape|A grape is a small juicy fruit that grows in bunches on a vine.
+a strawberry|A strawberry is a soft red fruit with tiny seed-like spots on the outside.
+a peach|A peach is a juicy fruit with fuzzy skin and a hard pit.
+a watermelon|A watermelon is a large fruit with a thick rind and watery flesh.
+a carrot|A carrot is an edible root vegetable that is usually orange.
+a potato|A potato is a starchy tuber that grows underground and is eaten as a vegetable.
+an onion|An onion is a vegetable with a bulb made of layers and a strong flavor.
+spinach|Spinach is a leafy green vegetable whose leaves can be eaten raw or cooked.
+rice|Rice is a grain grown for its seeds, which people cook and eat.
+bread|Bread is food made by baking dough, usually made with flour and water.
+flour|Flour is a powder made by grinding grain such as wheat.
+milk|Milk is a liquid produced by mammals to feed their young.
+butter|Butter is a dairy food made by churning cream until the fat comes together.
+cheese|Cheese is a food made from the curds of milk.
+a seed|A seed contains a young plant and can grow into a new plant under suitable conditions.
+a root|A root is the part of a plant that anchors it and absorbs water and minerals.
+a leaf|A leaf is a plant part that usually uses sunlight to make food.
+a flower|A flower is the reproductive part of a flowering plant.
+a tree|A tree is a plant with a woody trunk and branches.
+a forest|A forest is a large area where many trees grow together.
+a bee|A bee is a flying insect that gathers nectar and pollen from flowers.
+a butterfly|A butterfly is an insect with large wings that develops from a caterpillar.
+an ant|An ant is a small insect that lives in a colony.
+a spider|A spider is an animal with eight legs. Many spiders spin silk webs.
+a frog|A frog is an amphibian that usually begins life in water as a tadpole.
+a fish|A fish is an animal that lives in water and generally breathes through gills.
+a whale|A whale is a large mammal that lives in water and comes to the surface to breathe air.
+a bat|A bat is a flying mammal with wings made of skin stretched between its fingers.
+a penguin|A penguin is a bird that swims with flipper-like wings and cannot fly.
+a bird|A bird is an animal with feathers, a beak and wings that lays eggs.
+a cat|A cat is a small mammal with whiskers and sharp claws, often kept as a pet.
+a dog|A dog is a domesticated mammal often kept as a companion or working animal.
+a cow|A cow is an adult female bovine. Cows raised on farms may produce milk.
+an egg|An egg is a reproductive structure in which a young animal can develop.
+a mammal|A mammal is an animal whose young are fed milk produced by the mother.
+a habitat|A habitat is the natural place where an organism lives.
+water|Water is a substance made of hydrogen and oxygen. It is normally liquid at room temperature.
+ice|Ice is water in its solid form.
+steam|Steam is water in its gaseous form.
+rain|Rain is liquid water that falls from clouds in drops.
+snow|Snow is precipitation made of ice crystals that fall from clouds.
+fog|Fog is a cloud of tiny water droplets or ice crystals near the ground.
+a river|A river is a natural stream of water that flows toward another body of water.
+a lake|A lake is a body of water surrounded by land.
+an ocean|An ocean is a vast body of salt water.
+a mountain|A mountain is a large landform that rises high above the surrounding area.
+an island|An island is an area of land completely surrounded by water.
+a desert|A desert is a region that receives very little precipitation.
+a volcano|A volcano is an opening in Earth's crust through which molten rock, ash and gases can escape.
+a planet|A planet is a large, nearly round object that orbits a star and does not produce light by fusion.
+a star|A star is a luminous ball of hot gas that releases energy through nuclear fusion.
+the sun|The Sun is the star at the center of our solar system. It provides Earth with light and heat.
+the moon|The Moon is Earth's natural satellite. It orbits Earth and reflects sunlight.
+gravity|Gravity is the attraction between objects with mass. It pulls objects toward Earth.
+friction|Friction is a force that resists motion between surfaces in contact.
+sound|Sound is a vibration that travels through a material such as air or water.
+a shadow|A shadow is a darker area formed when an object blocks light.
+a magnet|A magnet is an object that produces a magnetic field and can attract materials such as iron.
+a battery|A battery stores chemical energy and supplies electrical energy to a circuit.
+a thermometer|A thermometer is an instrument used to measure temperature.
+a compass|A compass is an instrument whose magnetic needle helps show direction.
+a clock|A clock is a device that measures and displays time.
+a calendar|A calendar organizes dates into days, weeks and months.
+a map|A map is a representation of a place that shows features such as roads, rivers or borders.
+a key|A key is a small shaped object used to open or close a lock.
+a chair|A chair is a piece of furniture designed for one person to sit on.
+a table|A table is furniture with a raised flat surface for placing things on.
+a spoon|A spoon is a utensil with a small bowl on a handle for scooping food or liquid.
+a fork|A fork is a utensil with prongs used to pick up food.
+a kettle|A kettle is a container used to heat or boil water.
+a refrigerator|A refrigerator is an appliance that keeps food cold to slow spoilage.
+a pencil|A pencil is a writing tool with a solid core, usually graphite, that leaves marks.
+a book|A book is a collection of written or illustrated pages bound together, or a digital equivalent.
+a library|A library is a collection or place where people can access books and other resources.
+a bicycle|A bicycle is a vehicle with two wheels, usually powered by pedals.
+a bridge|A bridge is a structure that carries a path or road across a gap.
+an umbrella|An umbrella is a portable folding cover that protects a person from rain or sun.
+a mirror|A mirror is a smooth surface that reflects light to form an image.
+a camera|A camera is a device that captures images by recording light.
+a microscope|A microscope is an instrument that magnifies objects too small to see clearly with the eye.
+a telescope|A telescope collects light to help people observe distant objects.
+a computer|A computer is a machine that follows instructions to process and store information.
+a keyboard|A keyboard is an input device with keys used to enter text and commands.
+a screen|A screen is a surface that displays images or text.
+software|Software is a set of programs and instructions that tell a computer what to do.
+an algorithm|An algorithm is a sequence of steps for solving a problem or carrying out a task.
+a variable|A variable in programming is a name that refers to a value.
+a Python for loop|A Python for loop repeats a block of code for each item in an iterable, such as a list.
+a while loop|A while loop repeats a block of code as long as a condition remains true.
+a function|In programming, a function is a reusable block of code that can take inputs and return a result.
+a list in Python|A Python list is an ordered, changeable collection of items.
+a dictionary in Python|A Python dictionary stores values that can be looked up by their keys.
+a database|A database is an organized collection of data that can be stored, searched and updated.
+a password|A password is a secret string used to help verify a person's identity.
+a fraction|A fraction represents a part of a whole or the ratio of two numbers.
+a triangle|A triangle is a shape with three straight sides and three angles.
+a square|A square is a shape with four equal straight sides and four right angles.
+a circle|A circle is a curve whose points are all the same distance from its center.
+photosynthesis|Photosynthesis is the process by which plants use sunlight, water and carbon dioxide to make sugars.
+evaporation|Evaporation is the change from liquid to gas at a liquid's surface.
+condensation|Condensation is the change from gas to liquid, such as water droplets forming on a cold glass.
+melting|Melting is the change of a substance from solid to liquid as it absorbs heat.
+recycling|Recycling is the process of turning used materials into materials for new products.
+an echo|An echo is a sound heard again after sound waves reflect from a surface.

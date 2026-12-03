@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f7f3"><title>LocalDialogue</title>
+<style>
+:root{--ink:#24251f;--muted:#62645a;--line:#d9dbcf;--green:#294e42;--paper:#f8f7f3;color:var(--ink);font:16px/1.55 "DM Sans","Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper)}button,input,textarea{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #908246;outline-offset:3px}
+header{height:74px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:0 clamp(18px,5vw,80px);background:#fffefa}.brand{display:flex;align-items:center;gap:11px;font-size:19px;font-weight:700;letter-spacing:-.04em}.mark{display:inline-grid;place-items:center;width:35px;height:35px;background:var(--green);color:#e0f6aa;border-radius:10px 10px 10px 3px;font:italic bold 28px/1 Georgia}.quiet,.suggest{background:transparent;border:1px solid var(--line);border-radius:8px;padding:8px 13px;font-size:14px}.quiet:hover,.suggest:hover{background:#e9ecdf}
+.shell{max-width:830px;padding:0 clamp(16px,3vw,32px);margin:auto;min-height:calc(100dvh - 74px);display:flex;flex-direction:column}.empty{margin:auto 0;padding:clamp(38px,8vh,95px) 0}.empty .mark{width:55px;height:55px;font-size:43px;border-radius:16px 16px 16px 5px}.empty h1{font:normal clamp(40px,7vw,66px)/1.08 "Instrument Serif",Georgia,serif;letter-spacing:-.055em;margin:22px 0 10px}.sub{color:var(--muted);margin:0}.suggestions{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.suggest{background:#fffefa}
+#log{display:grid;gap:20px;padding:25px 0}#log:empty{display:none}article{max-width:89%;justify-self:start}article.user{justify-self:end;background:#e8eddf;border-radius:15px 15px 3px 15px;padding:9px 16px}article strong{font-size:12px;color:var(--green)}article p{white-space:pre-wrap;overflow-wrap:anywhere;margin:3px 0}
+form{margin-top:auto;position:sticky;bottom:0;background:var(--paper);padding:12px 0 18px}.composer{background:white;border:1px solid #bfc5b7;border-radius:18px;padding:13px 15px;box-shadow:0 4px 18px #2836240a}.composer:focus-within{border-color:var(--green)}textarea{border:0;display:block;width:100%;resize:vertical;min-height:60px;max-height:30vh;background:transparent;color:var(--ink);padding:4px}.tools,.meta{display:flex;align-items:center;justify-content:space-between;gap:8px}.tools label,.meta{font-size:12px;color:var(--muted)}input{accent-color:var(--green)}#send{background:var(--green);border:0;color:white;border-radius:9px;padding:8px 16px;font-weight:600}button:disabled{opacity:.5}.meta{flex-wrap:wrap;padding:7px 4px 0}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}[hidden]{display:none!important}
+.actions{display:flex;align-items:center;gap:12px}.actions label{font-size:13px}.actions select{font:inherit;padding:7px;border:1px solid var(--line);border-radius:8px;background:#fffefa;color:var(--ink)}@media(max-width:540px){header{height:auto;min-height:74px;flex-wrap:wrap;gap:8px;padding:10px 16px}.actions{flex-wrap:wrap;gap:6px}}
+</style></head>
+<body><header><div class="brand"><span class="mark" aria-hidden="true">L</span>LocalDialogue</div><div class="actions"><label>Model <select id="model"><option value="chat">LocalDialogue · trained 150M</option><option value="assistant" {{qwen_state}}>Qwen2.5 · 1.5B</option></select></label><button class="quiet" id="reset">+ New chat</button></div></header>
+<main class="shell"><section class="empty" id="welcome"><span class="mark" aria-hidden="true">L</span><h1>Start a conversation.</h1><p class="sub">Choose a local model and send a message.</p>
+<div class="suggestions"><button class="suggest">What is an apple?</button><button class="suggest">I am playing cricket</button></div></section>
+<section id="log" role="log" aria-label="Conversation"></section>
+<form><div class="composer"><label class="sr" for="message">Your message</label><textarea rows="2" id="message" placeholder="Write a message…" required></textarea>
+<div class="tools"><label><input id="lookup" type="checkbox" checked> Local dictionary</label><button id="send">Send ↑</button></div></div>
+<div class="meta"><span id="spec"></span><span id="status" role="status"></span></div></form></main>
+<script>
+const el=id=>document.getElementById(id);
+const input=el("message"), log=el("log"), form=input.form, model=el("model");
+let turns=[], sources=[];
+function key(){return "folio-chat-"+model.value;}
+function save(){try{sessionStorage.setItem(key(),JSON.stringify({history:turns,sources,useDictionary:el("lookup").checked}));}catch{}}
+function display(role,text,source){
+  el("welcome").hidden=true;
+  const row=document.createElement("article"),name=document.createElement("strong"),body=document.createElement("p");
+  row.className=role;name.textContent=role==="user"?"You":source||(model.value==="chat"?"LocalDialogue":"Qwen2.5");body.textContent=text;
+  row.append(name,body);log.append(row);return row;
+}
+function restore(){
+  turns=[];sources=[];log.replaceChildren();input.value="";el("status").textContent="";el("welcome").hidden=false;
+  el("lookup").parentElement.hidden=model.value!=="chat";
+  el("spec").textContent=model.value==="chat"?"LocalDialogue · {{chat_size}} parameters · {{chat_context}}-token context":"Qwen2.5 Instruct · 1.5B parameters · 8,192-token context";
+  try{
+  const saved=JSON.parse(sessionStorage.getItem(key()))||(model.value==="chat" && (JSON.parse(sessionStorage.getItem("chanu-chat-v1"))||JSON.parse(sessionStorage.getItem("local-gpt-transcript"))));
+  if(saved && (!saved.mode || saved.mode==="chat") && Array.isArray(saved.history)){
+    el("lookup").checked=saved.useDictionary!==false;
+    saved.history.forEach((turn,i)=>{if(Array.isArray(turn)&&turn.length===2&&turn.every(x=>typeof x==="string")){
+      turns.push(turn);sources.push(saved.sources?.[i]||null);display("user",turn[0]);display("assistant",turn[1],sources.at(-1));
+    }});
+  }
+}catch{}
+}
+restore(); model.onchange=restore;
+el("reset").onclick=()=>{turns=[];sources=[];log.replaceChildren();el("welcome").hidden=false;el("status").textContent="";input.value="";save();input.focus();};
+el("lookup").onchange=save;
+document.querySelectorAll(".suggest").forEach(b=>b.onclick=()=>{input.value=b.textContent;form.requestSubmit();});
+form.onsubmit=async event=>{
+  event.preventDefault();const prompt=input.value.trim();if(!prompt||el("send").disabled)return;
+  const controls=[model,input,el("send"),el("reset"),el("lookup")];controls.forEach(x=>x.disabled=true);
+  const pending=display("user",prompt);input.value="";el("status").textContent="Thinking…";window.scrollTo(0,document.body.scrollHeight);
+  try{
+    const res=await fetch("/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt,stage:model.value,history:turns,use_dictionary:el("lookup").checked})});
+    const data=await res.json();if(!res.ok||!data.answer)throw new Error(data.error||"No reply received. Try again.");
+    display("assistant",data.answer,data.source);turns.push([prompt,data.answer]);sources.push(data.source||null);save();el("status").textContent="";
+  }catch(error){pending.remove();input.value=prompt;el("welcome").hidden=turns.length>0;el("status").textContent=error.message;}
+  finally{controls.forEach(x=>x.disabled=false);input.focus();window.scrollTo(0,document.body.scrollHeight);}
+};
+input.onkeydown=e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();form.requestSubmit();}};
+</script></body></html>

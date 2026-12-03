@@ -1,0 +1,25 @@
+ice melt|What turns an ice cube into a liquid?|Why is my ice cube turning into water?|Tell me why warming ice makes it change state.
+puddle disappear|Where does rainwater on pavement go on a warm day?|What makes a small pool of water shrink in the sunshine?|Why is the ground no longer wet after a while?
+cold glass|My chilled bottle is wet on the outside. Why?|What causes a cold drink to sweat?|Does water on the outer surface of a chilled can come through the metal?
+hearing thunder|The sky lights up, then there is a boom. Explain the delay.|Why does the flash arrive sooner than the noise in a storm?|Does the sound from lightning reach me as quickly as its light?
+sky blue|What gives the daytime sky its color?|Why does the atmosphere look blue in sunshine?|Explain the blue color overhead on a clear day.
+need sunlight|What do green plants use light for?|How does sunshine help a plant produce food?|Why does a plant need light to make sugar?
+have roots|What jobs do the roots of a plant perform?|How does a plant stay in place and get water?|What are roots for?
+day and night|Why does my town become dark every evening?|What causes the cycle of daytime and nighttime?|How can it be morning in one country and night in another?
+Moon look bright|Where does moonlight come from?|Does the Moon make the light we see?|What lights up the Moon?
+ball fall|Why does an object move down when I let go of it?|Which force pulls something I release toward Earth?|If I drop a stone, why does it land on the floor?
+shadow form|Why is the area behind me darker in sunlight?|What causes an object to cast a shadow?|How does blocking light create a dark patch?
+wet clothes dry|Where does the water in a drying shirt go?|Why does laundry get dry in the air?|What happens to moisture in a towel on a drying rack?
+mirror show|Why can I see my face in a mirror?|How is a reflection produced on a smooth mirror?|How does light form a mirror image?
+bicycle move|What makes the wheels turn when I pedal?|How does pedaling propel a bike?|Tell me how a bike's chain helps it move.
+fish breathe|How do fish get oxygen while submerged?|What allows a fish to breathe in a pond?|Where does a fish get oxygen under water?
+seed start|What happens when a seed germinates?|What does a seed need in order to sprout?|How does a new plant begin growing from a seed?
+use a dictionary|Where should I look up the meaning of a word?|What can a word dictionary tell me?|How could I check a word's pronunciation?
+average of|I have five measurements. How can I find their arithmetic mean?|Which calculation gives the average of a list?|How is a mean calculated from several values?
+area of a rectangle|How much space does a rectangle cover?|Which measurements do I multiply for rectangular area?|What formula gives the area inside a rectangle?
+loop work|What happens on each pass through a for loop in Python?|How can Python run some code once for each item?|Describe iterating through a collection with a for loop.
+list and a dictionary|How do Python lists and dictionaries store things differently?|When is a key used instead of an index in Python?|Compare a Python list with a dictionary.
+ice and steam|How are frozen water and water vapor different?|Which states of matter are ice and steam?|Compare water as ice with water as steam.
+weather and climate|How do long-term climate patterns differ from today's weather?|Can you compare climate with weather?|What is meant by climate versus daily conditions?
+water freezes|What does liquid water become when it gets cold enough?|Describe the change when water turns to ice.|Which state is water in after freezing?
+fruit from a vegetable|How do botanists identify a fruit?|Which part of a flower develops into a fruit?|What makes a plant part a fruit in botanical terms?

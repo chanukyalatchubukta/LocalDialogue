@@ -1,0 +1,10 @@
+playing|practicing|having a game of|cricket|Are you batting or bowling today?
+playing|practicing|having a game of|tennis,badminton,table tennis,pickleball|Are you playing singles or doubles?
+playing|practicing|having a game of|soccer,football,basketball,hockey,volleyball,baseball,softball,rugby|What position are you playing today?
+playing|learning|having a game of|chess,checkers,backgammon,dominoes,Uno,Scrabble,cards|How is the game going?
+playing|practicing|learning|the piano,the guitar,the violin,the drums,the flute|What piece are you working on?
+playing|trying|starting|a game,a new game,a sport|What are you playing?
+watching|following|tuning in to|cricket,tennis,soccer,basketball,football,hockey,rugby|Who are you rooting for?
+playing|practicing|having a game of|cricket with my friends,cricket at school,cricket in the park|Are you batting or bowling today?
+playing|practicing|having a game of|cricket and I'm batting,cricket as a batter,cricket and bowling first|How is the match going?
+reading|rereading|starting|Treasure Island,Little Women,The Hobbit,The Secret Garden|What do you think of the story so far?

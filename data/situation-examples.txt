@@ -1,0 +1,28 @@
+in the car|riding in a car|sitting in a car|in my car|Where are you headed?
+on a bus|taking the bus|riding the bus|at the bus stop|Where are you taking the bus today?
+on a train|riding the train|taking a train|at the train station|Where are you headed on the train?
+at the airport|waiting for my flight|about to board a plane|flying today|Where are you flying to?
+at school|sitting in class|in the classroom|at college|What are you studying today?
+in the library|visiting a library|browsing the library|at my local library|Are you looking for something to read?
+at a park|visiting the park|in the park|outside at the park|What are you doing at the park?
+in my kitchen|making dinner|cooking lunch|about to cook|What are you making?
+at home|back home|home for the day|relaxing at home|How has your day been?
+at work|working today|in the office|starting my shift|How is work going?
+on the beach|by the ocean|visiting the beach|at the seaside|What's the weather like there?
+at a cafe|getting coffee|at a coffee shop|ordering a coffee|What are you having?
+at a restaurant|out for dinner|looking at a menu|eating out|What are you thinking of ordering?
+at the store|shopping for groceries|in a supermarket|buying groceries|What's on your shopping list?
+at the gym|working out|getting some exercise|starting my workout|What kind of exercise are you doing?
+playing a game|gaming|playing video games|trying a new game|What game are you playing?
+reading|reading a novel|starting a book|halfway through a book|What are you reading?
+listening to music|playing some music|listening to a song|putting on a playlist|What are you listening to?
+watching TV|watching a movie|at the cinema|starting a film|What are you watching?
+drawing|sketching|painting a picture|working on some art|What are you drawing or painting?
+learning to code|writing code|working on a program|programming|What are you building?
+studying|doing homework|revising for an exam|working on an assignment|What subject are you working on?
+walking my dog|out with my dog|taking the dog outside|walking the puppy|What's your dog's name?
+in the garden|planting seeds|gardening|watering my plants|What are you growing?
+bored|feeling bored|looking for something to do|out of ideas|Would you like a game or an idea for something to do?
+excited|really happy|feeling great|in a good mood|What's making you feel that way?
+tired|worn out|sleepy|exhausted today|Was it a long day?
+sad|feeling down|having a rough day|upset|Do you want to talk about what happened?

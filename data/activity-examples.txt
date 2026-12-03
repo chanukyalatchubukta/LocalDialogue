@@ -1,0 +1,9 @@
+eating|having a bite of|snacking on|a banana,an orange,some bread,a peach,some rice,a sandwich,a carrot,some cheese,a mango,some grapes|How does it taste?
+drinking|sipping|having a sip of|milk,water,orange juice,lemonade,tea,hot chocolate,coffee|How's your drink?
+fixing|repairing|trying to fix|a bike,a chair,a computer,a door,a radio,a lamp,a table|What's wrong with it?
+drawing|sketching|painting|a banana,a chair,a cat,a car,a flower,a dog,a house|How is the picture coming along?
+washing|cleaning|wiping down|a chair,a car,a table,a window,my bike,the dishes|How's the cleaning going?
+planting|growing|watering|a flower,some spinach,a tree,some carrots,some onions,some seeds|What are you growing in your garden?
+reading|looking through|browsing|a book,a magazine,a newspaper,a comic,a novel|What are you reading about?
+building|making|putting together|a chair,a table,a shelf,a birdhouse,a model car|How is the project coming along?
+cooking|preparing|making dinner with|rice,some carrots,potatoes,spinach,noodles,beans|What dish are you making?
